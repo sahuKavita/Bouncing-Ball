@@ -1,0 +1,56 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: aqua;
+    
+}
+.emoji{
+  
+   font-size: 55px;
+   animation-name:zigzag;
+   animation-delay: 2s;
+   animation: zigzag 1.6s ease-in-out infinite;
+}@keyframes zigzag {
+    /* horizontal travel left->right then back; vertical negative = up (bounce) */
+    0%   { transform: translate(0px, 0px)  }
+    12.5%{ transform: translate(48px, 30px) } /* up-right */
+    25%  { transform: translate(96px, 50px)    } /* down-right */
+    37.5%{ transform: translate(244px, 130px)} /* up-right */
+    50%  { transform: translate(192px, 150px)  } /* mid-way */
+    62.5%{ transform: translate(144px, 180px)} /* up-left */
+    75%  { transform: translate(96px, 356px)   } /* down-left */
+    87.5%{ transform: translate(48px, 218px) } /* small up-left */
+    100% { transform: translate(0px, 0px)   }  /* back to start */
+  }
+.botl{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 220px;
+    margin-left: 210px;
+    font-size: 40px;
+    
+}
+.kissing{
+    animation: kissing 1s infinite;
+   font-size: 48px;
+}
+@keyframes kissing{
+    10%{
+        transform: translate(0px,0px);
+    }
+50%{
+    transform: translate(88px,55px);
+}
+67%{
+    transform: translate(155px,144px);
+}
+78%{
+    transform: translate(200px,190px);}
+    86%{
+        transform: translate(280px,250px);
+    }
+
+}
